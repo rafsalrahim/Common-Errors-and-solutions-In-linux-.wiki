@@ -1,4 +1,4 @@
-## Solution for key lock error occurs when we try to install something.
+## Solution for key lock error occurs when we try to install something in Linux.
 
 `sudo rm /var/lib/apt/lists/lock `
 
